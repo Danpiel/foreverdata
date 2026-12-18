@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# the datasets and notices stay byte for byte as the libraries released them (versions.json has their SHA-256)
+*.json -text
+NOTICE-*.md -text

@@ -1,0 +1,45 @@
+name: sync
+
+# Every hour: the three datasets and their notices, byte for byte as the libraries' newest releases have them
+# (.github/sync.sh). When any of them changed, they are committed as "Data: <dataset> <version>, ...". The libraries
+# rebuild their data up to three times a day, so a release is here within the hour.
+#
+# (GitHub stops the schedules of a public repository with no activity for 60 days; the data commits keep this one
+# going. If they ever stop, the Actions tab turns it back on.)
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Take the libraries' newest releases
+        id: sync
+        run: echo "changed=$(bash .github/sync.sh)" >> "$GITHUB_OUTPUT"
+
+      - name: Commit what changed
+        if: steps.sync.outputs.changed != ''
+        env:
+          CHANGED: ${{ steps.sync.outputs.changed }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- *.json NOTICE-*.md
+          git commit -q -m "Data: $CHANGED"
+          git push -q origin HEAD:main
+          echo "Updated: $CHANGED" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Say nothing changed
+        if: steps.sync.outputs.changed == ''
+        run: echo "The files are the newest releases already." >> "$GITHUB_STEP_SUMMARY"
