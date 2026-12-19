@@ -19,11 +19,11 @@
   },
   "professions": {
     "library": "LibForeverProfessions",
-    "version": "2026.12.18.2",
-    "tag": "v2026.12.18.2",
+    "version": "2026.12.19",
+    "tag": "v2026.12.19",
     "build": "1.60.1.71542",
-    "sha256": "65d9b05aff1c5f1985fae42bd89d2759483000a6e101efdaa2cb35126561d070",
+    "sha256": "a849d2350b9dc520bd34f72a3bb782d735c33c9a1525a3e79b44c4e71d13ea46",
     "bytes": 2244502,
-    "source": "https://github.com/Danpiel/LibForeverProfessions/blob/v2026.12.18.2/dataset/forever-professions.json"
+    "source": "https://github.com/Danpiel/LibForeverProfessions/blob/v2026.12.19/dataset/forever-professions.json"
   }
 }
