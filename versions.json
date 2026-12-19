@@ -1,21 +1,21 @@
 {
   "loot": {
     "library": "LibForeverLoot",
-    "version": "2026.12.18.2",
-    "tag": "v2026.12.18.2",
+    "version": "2026.12.19",
+    "tag": "v2026.12.19",
     "build": "1.60.1.71542",
-    "sha256": "3267214122b4e57c8174c34f02b6f7b6ca6d758f5346c45e238955db2e2cc2ad",
-    "bytes": 417653,
-    "source": "https://github.com/Danpiel/LibForeverLoot/blob/v2026.12.18.2/dataset/forever-loot.json"
+    "sha256": "01be0f35a2c986f13fcd37afa068aa93b8664d2480d4ad0e1f84068f03547a4c",
+    "bytes": 975388,
+    "source": "https://github.com/Danpiel/LibForeverLoot/blob/v2026.12.19/dataset/forever-loot.json"
   },
   "factions": {
     "library": "LibForeverFactions",
-    "version": "2026.12.18.2",
-    "tag": "v2026.12.18.2",
+    "version": "2026.12.19",
+    "tag": "v2026.12.19",
     "build": "1.60.1.71542",
-    "sha256": "51b320c6d17e18a3e5cafbb4462383f8e27a3d9aeaee7246ddcd0a81bbe7d33a",
-    "bytes": 866339,
-    "source": "https://github.com/Danpiel/LibForeverFactions/blob/v2026.12.18.2/dataset/forever-factions.json"
+    "sha256": "a28c6eed6772e4538e33832b26b9d50766d9ba580a681e94a232096c636042f2",
+    "bytes": 867657,
+    "source": "https://github.com/Danpiel/LibForeverFactions/blob/v2026.12.19/dataset/forever-factions.json"
   },
   "professions": {
     "library": "LibForeverProfessions",
