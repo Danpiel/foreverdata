@@ -10,12 +10,12 @@
   },
   "factions": {
     "library": "LibForeverFactions",
-    "version": "2026.12.19.2",
-    "tag": "v2026.12.19.2",
+    "version": "2026.12.19.3",
+    "tag": "v2026.12.19.3",
     "build": "1.60.1.71542",
-    "sha256": "e646d1a645e0b6cf5c89082f1a0d4fbfe234975cb742ca9cdb001d86aa21c9c7",
-    "bytes": 868047,
-    "source": "https://github.com/Danpiel/LibForeverFactions/blob/v2026.12.19.2/dataset/forever-factions.json"
+    "sha256": "3131a9eec52a11d0e3f9c2856971959682d67c3389ee715ecccaa66c6df822cd",
+    "bytes": 868070,
+    "source": "https://github.com/Danpiel/LibForeverFactions/blob/v2026.12.19.3/dataset/forever-factions.json"
   },
   "professions": {
     "library": "LibForeverProfessions",
