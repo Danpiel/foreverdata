@@ -12589,7 +12589,7 @@
    ],
    [
     "w",
-    8
+    9
    ]
   ],
   "10154": [
@@ -13655,8 +13655,8 @@
    ],
    [
     "d",
-    2350,
-    60.0
+    442,
+    48.6
    ],
    [
     "w",
@@ -13755,7 +13755,7 @@
    [
     "d",
     3283,
-    3.8
+    3.6
    ]
   ],
   "11098": [
@@ -14229,7 +14229,7 @@
    [
     "d",
     2351,
-    13.5
+    14.3
    ],
    [
     "d",
@@ -16565,7 +16565,7 @@
    ],
    [
     "w",
-    211
+    212
    ]
   ],
   "14090": [
@@ -16757,7 +16757,7 @@
    [
     "d",
     3251,
-    7.1
+    6.2
    ],
    [
     "d",
@@ -18135,7 +18135,7 @@
    [
     "d",
     3269,
-    4.2
+    3.1
    ],
    [
     "d",
@@ -19346,7 +19346,7 @@
    [
     "d",
     3286,
-    3.2
+    3.0
    ],
    [
     "d",
@@ -20414,7 +20414,7 @@
    [
     "d",
     3266,
-    2.8
+    2.2
    ],
    [
     "d",
@@ -20803,7 +20803,7 @@
    [
     "d",
     4054,
-    9.1
+    8.3
    ],
    [
     "d",
@@ -20837,7 +20837,7 @@
    [
     "d",
     4054,
-    9.1
+    8.3
    ],
    [
     "d",
@@ -22223,7 +22223,7 @@
    [
     "d",
     3286,
-    3.2
+    3.0
    ]
   ],
   "2079": [
@@ -22674,13 +22674,13 @@
    ],
    [
     "d",
-    2563,
-    44.1
+    2350,
+    55.6
    ],
    [
     "d",
-    2350,
-    53.3
+    2563,
+    44.1
    ],
    [
     "d",
@@ -22850,6 +22850,11 @@
    ]
   ],
   "2409": [
+   [
+    "d",
+    3269,
+    3.1
+   ],
    [
     "d",
     3244,
@@ -29970,7 +29975,7 @@
    [
     "d",
     2384,
-    1.9
+    1.8
    ]
   ],
   "3395": [
@@ -30083,7 +30088,7 @@
    [
     "d",
     2351,
-    37.8
+    42.9
    ],
    [
     "d",
@@ -30100,7 +30105,7 @@
    [
     "d",
     2350,
-    13.3
+    16.7
    ],
    [
     "d",
@@ -30112,7 +30117,7 @@
    [
     "d",
     2384,
-    38.5
+    39.3
    ],
    [
     "d",
@@ -30694,7 +30699,7 @@
    [
     "d",
     2351,
-    43.2
+    38.8
    ],
    [
     "d",
@@ -33474,12 +33479,12 @@
    ],
    [
     "d",
-    3415,
+    3243,
     0
    ],
    [
     "d",
-    3243,
+    3415,
     0
    ]
   ],
@@ -33689,7 +33694,7 @@
    [
     "d",
     3269,
-    4.2
+    3.1
    ],
    [
     "d",
@@ -34088,7 +34093,7 @@
    [
     "d",
     3286,
-    6.5
+    9.1
    ]
   ],
   "5098": [
@@ -35532,7 +35537,7 @@
    [
     "d",
     4054,
-    27.3
+    33.3
    ]
   ],
   "5869": [
@@ -36148,7 +36153,7 @@
    [
     "d",
     3269,
-    4.2
+    3.1
    ],
    [
     "d",
@@ -38921,13 +38926,13 @@
    ],
    [
     "d",
-    3286,
-    25.8
+    36,
+    24.3
    ],
    [
     "d",
-    36,
-    24.3
+    3286,
+    24.2
    ],
    [
     "w",
@@ -57153,6 +57158,7 @@
       249790
      ],
      "encounter": 3337,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3337-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -57252,6 +57258,7 @@
       250070
      ],
      "encounter": 3338,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3338-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -57349,6 +57356,7 @@
       263564
      ],
      "encounter": 3339,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3339-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -57448,6 +57456,7 @@
       257638
      ],
      "encounter": 3340,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3340-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -57546,6 +57555,7 @@
       249787
      ],
      "encounter": 3341,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3341-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -57644,6 +57654,7 @@
       253861
      ],
      "encounter": 3342,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3342-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -57741,6 +57752,7 @@
       250074
      ],
      "encounter": 3343,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3343-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -57814,6 +57826,7 @@
       250076
      ],
      "encounter": 3344,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3344-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -57917,6 +57930,7 @@
       250075
      ],
      "encounter": 3345,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3345-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -58015,6 +58029,7 @@
       250077
      ],
      "encounter": 3346,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3346-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -58085,6 +58100,7 @@
       263143
      ],
      "encounter": 3347,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3347-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -58175,6 +58191,7 @@
       250078
      ],
      "encounter": 3348,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3348-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -58253,6 +58270,7 @@
       250079
      ],
      "encounter": 3349,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3349-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -58333,6 +58351,10 @@
       ],
       [
        280213,
+       0
+      ],
+      [
+       280603,
        0
       ],
       [
@@ -58426,6 +58448,7 @@
       10184
      ],
      "encounter": 1084,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/1084-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -58574,6 +58597,7 @@
       259867
      ],
      "encounter": 3491,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3491-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -58641,6 +58665,7 @@
       259866
      ],
      "encounter": 3483,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3483-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -58708,6 +58733,7 @@
       259907
      ],
      "encounter": 3484,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3484-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -58771,6 +58797,7 @@
       259902
      ],
      "encounter": 3489,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3489-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -58838,6 +58865,7 @@
       259904
      ],
      "encounter": 3486,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3486-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -58906,6 +58934,7 @@
       259906
      ],
      "encounter": 3485,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3485-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -58972,13 +59001,15 @@
       "ruRU": "Мучения сайаадов",
       "zhCN": "萨亚德的折磨",
       "zhTW": "薩亞德的苦痛"
-     }
+     },
+     "portrait": 2834
     },
     {
      "creatures": [
       259911
      ],
      "encounter": 3487,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3487-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -59016,6 +59047,7 @@
       259912
      ],
      "encounter": 3490,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3490-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -59064,6 +59096,7 @@
       259913
      ],
      "encounter": 3488,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3488-icon.jpg",
      "kind": "boss",
      "loot": [
       [
@@ -77492,6 +77525,10 @@
   "280502": {
    "name": "Relic of the Fang",
    "quality": 1
+  },
+  "280603": {
+   "name": "Gray Druid Moose Mount",
+   "quality": 4
   },
   "280679": {
    "name": "Relic of the Claw",
