@@ -9,6 +9,7 @@ libs=(
 	"loot LibForeverLoot dataset/forever-loot.json"
 	"factions LibForeverFactions dataset/forever-factions.json"
 	"professions LibForeverProfessions dataset/forever-professions.json"
+	"quests LibForeverQuests dataset/forever-quests.json"
 )
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT

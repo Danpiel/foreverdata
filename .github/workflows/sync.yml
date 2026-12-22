@@ -1,6 +1,6 @@
 name: sync
 
-# Every hour: the three datasets and their notices, byte for byte as the libraries' newest releases have them
+# Every hour: the datasets and their notices, byte for byte as the libraries' newest releases have them
 # (.github/sync.sh). When any of them changed, they are committed as "Data: <dataset> <version>, ...". The libraries
 # rebuild their data up to three times a day, so a release is here within the hour.
 #
