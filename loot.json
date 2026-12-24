@@ -57712,6 +57712,10 @@
       249790
      ],
      "encounter": 3337,
+     "game_name": "Bandalar, Summit Guardian",
+     "game_names": {
+      "ruRU": "Бандалар Страж Пика"
+     },
      "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3337-icon.jpg",
      "kind": "boss",
      "loot": [
@@ -57792,7 +57796,7 @@
        0
       ]
      ],
-     "name": "Bandalar, Summit Guardian",
+     "name": "Bandalar",
      "names": {
       "deDE": "Bandalar, Hüter des Gipfels",
       "esES": "Bandalar, Guardián de la Cima",
@@ -57800,584 +57804,12 @@
       "frFR": "Bandalar, gardien du sommet",
       "koKR": "정상의 수호자 반달라",
       "ptBR": "Bandalar, Guardião do Cume",
-      "ruRU": "Бандалар Страж Пика",
+      "ruRU": "Бандалар",
       "zhCN": "班达拉尔，巅峰守卫",
       "zhTW": "『峰頂守護者』邦達拉爾"
      },
      "portrait": 136071,
      "seen": 3
-    },
-    {
-     "creatures": [
-      250070
-     ],
-     "encounter": 3338,
-     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3338-icon.jpg",
-     "kind": "boss",
-     "loot": [
-      [
-       278416,
-       66.7
-      ],
-      [
-       278420,
-       66.7
-      ],
-      [
-       278422,
-       33.3
-      ],
-      [
-       278508,
-       33.3
-      ],
-      [
-       278226,
-       0
-      ],
-      [
-       278227,
-       0
-      ],
-      [
-       278413,
-       0
-      ],
-      [
-       278414,
-       0
-      ],
-      [
-       278417,
-       0
-      ],
-      [
-       278418,
-       0
-      ],
-      [
-       278419,
-       0
-      ],
-      [
-       278421,
-       0
-      ],
-      [
-       278424,
-       0
-      ],
-      [
-       278425,
-       0
-      ],
-      [
-       278426,
-       0
-      ],
-      [
-       278503,
-       0
-      ],
-      [
-       278510,
-       0
-      ],
-      [
-       278514,
-       0
-      ]
-     ],
-     "name": "Old Gloomlurker",
-     "names": {
-      "deDE": "Alter Finsterlauerer",
-      "esES": "Viejo Acechapenumbras",
-      "esMX": "Antiguo acechador penumbroso",
-      "frFR": "Vieux Sombrerôdeur",
-      "koKR": "늙은 암울잠복자",
-      "ptBR": "Velho Espreitreva",
-      "ruRU": "Старый мглистый скрытень",
-      "zhCN": "老暮暗潜伏者",
-      "zhTW": "老幽潛者"
-     },
-     "portrait": 140148,
-     "seen": 3
-    },
-    {
-     "creatures": [
-      250080,
-      250081,
-      263564
-     ],
-     "encounter": 3339,
-     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3339-icon.jpg",
-     "kind": "boss",
-     "loot": [
-      [
-       278255,
-       66.7
-      ],
-      [
-       278268,
-       66.7
-      ],
-      [
-       278256,
-       33.3
-      ],
-      [
-       278263,
-       33.3
-      ],
-      [
-       278218,
-       0
-      ],
-      [
-       278254,
-       0
-      ],
-      [
-       278257,
-       0
-      ],
-      [
-       278258,
-       0
-      ],
-      [
-       278259,
-       0
-      ],
-      [
-       278260,
-       0
-      ],
-      [
-       278264,
-       0
-      ],
-      [
-       278266,
-       0
-      ],
-      [
-       278267,
-       0
-      ],
-      [
-       278269,
-       0
-      ],
-      [
-       278498,
-       0
-      ],
-      [
-       278520,
-       0
-      ],
-      [
-       278526,
-       0
-      ],
-      [
-       278539,
-       0
-      ],
-      [
-       279489,
-       0
-      ]
-     ],
-     "name": "Time-Lost Battalion",
-     "names": {
-      "deDE": "Zeitverlorenes Bataillon",
-      "esES": "Batallón Tiempo Perdido",
-      "esMX": "Batallón Perdido en el Tiempo",
-      "frFR": "Bataillon perdu dans le temps",
-      "koKR": "잃어버린 시간의 대대",
-      "ptBR": "Batalhão Perdido no Tempo",
-      "ruRU": "Затерянный во времени батальон",
-      "zhCN": "迷时军团",
-      "zhTW": "時光流逝軍團"
-     },
-     "portrait": 136166,
-     "seen": 3
-    },
-    {
-     "creatures": [
-      257638
-     ],
-     "encounter": 3340,
-     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3340-icon.jpg",
-     "kind": "boss",
-     "loot": [
-      [
-       278272,
-       100.0
-      ],
-      [
-       278537,
-       100.0
-      ],
-      [
-       18203,
-       0
-      ],
-      [
-       278219,
-       0
-      ],
-      [
-       278220,
-       0
-      ],
-      [
-       278273,
-       0
-      ],
-      [
-       278274,
-       0
-      ],
-      [
-       278275,
-       0
-      ],
-      [
-       278277,
-       0
-      ],
-      [
-       278278,
-       0
-      ],
-      [
-       278280,
-       0
-      ],
-      [
-       278294,
-       0
-      ],
-      [
-       278295,
-       0
-      ],
-      [
-       278296,
-       0
-      ],
-      [
-       278297,
-       0
-      ],
-      [
-       278298,
-       0
-      ],
-      [
-       278499,
-       0
-      ],
-      [
-       278546,
-       0
-      ],
-      [
-       278547,
-       0
-      ]
-     ],
-     "name": "Sylvestris and Stormwraith",
-     "names": {
-      "deDE": "Sylvestris und Sturmgeist",
-      "esES": "Sylvestris y Tormentánima",
-      "esMX": "Sylvestris y Tempestánima",
-      "frFR": "Sylvestris et Voltombre",
-      "koKR": "실베스트리스와 폭풍망령",
-      "ptBR": "Sylvestris e Aparição da Tempestade",
-      "ruRU": "Сильвестра и Гиблошторм",
-      "zhCN": "希尔维斯翠丝与风暴怨灵",
-      "zhTW": "席兒維絲翠與暴風怨靈"
-     },
-     "portrait": 140306,
-     "seen": 1
-    },
-    {
-     "creatures": [
-      249787
-     ],
-     "encounter": 3341,
-     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3341-icon.jpg",
-     "kind": "boss",
-     "loot": [
-      [
-       278304,
-       100.0
-      ],
-      [
-       278311,
-       100.0
-      ],
-      [
-       278221,
-       0
-      ],
-      [
-       278299,
-       0
-      ],
-      [
-       278300,
-       0
-      ],
-      [
-       278301,
-       0
-      ],
-      [
-       278302,
-       0
-      ],
-      [
-       278303,
-       0
-      ],
-      [
-       278305,
-       0
-      ],
-      [
-       278306,
-       0
-      ],
-      [
-       278307,
-       0
-      ],
-      [
-       278308,
-       0
-      ],
-      [
-       278309,
-       0
-      ],
-      [
-       278310,
-       0
-      ],
-      [
-       278500,
-       0
-      ],
-      [
-       278524,
-       0
-      ],
-      [
-       278538,
-       0
-      ],
-      [
-       278540,
-       0
-      ],
-      [
-       279487,
-       0
-      ]
-     ],
-     "name": "Priestess of the Eclipse",
-     "names": {
-      "deDE": "Priesterin der Finsternis",
-      "esES": "Sacerdotisa del Eclipse",
-      "esMX": "Sacerdotisa del Eclipse",
-      "frFR": "Prêtresse de l’éclipse",
-      "koKR": "월식의 여사제",
-      "ptBR": "Sacerdotisa do Eclipse",
-      "ruRU": "Жрица Затмения",
-      "zhCN": "月蚀女祭司",
-      "zhTW": "月蝕女祭司"
-     },
-     "portrait": 136065,
-     "seen": 1
-    },
-    {
-     "creatures": [
-      253861
-     ],
-     "encounter": 3342,
-     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3342-icon.jpg",
-     "kind": "boss",
-     "loot": [
-      [
-       278222,
-       0
-      ],
-      [
-       278223,
-       0
-      ],
-      [
-       278312,
-       0
-      ],
-      [
-       278313,
-       0
-      ],
-      [
-       278314,
-       0
-      ],
-      [
-       278315,
-       0
-      ],
-      [
-       278316,
-       0
-      ],
-      [
-       278317,
-       0
-      ],
-      [
-       278318,
-       0
-      ],
-      [
-       278319,
-       0
-      ],
-      [
-       278320,
-       0
-      ],
-      [
-       278321,
-       0
-      ],
-      [
-       278322,
-       0
-      ],
-      [
-       278323,
-       0
-      ],
-      [
-       278480,
-       0
-      ],
-      [
-       278501,
-       0
-      ],
-      [
-       278541,
-       0
-      ],
-      [
-       278542,
-       0
-      ],
-      [
-       278544,
-       0
-      ]
-     ],
-     "name": "The Restoration of Ala'ro",
-     "names": {
-      "deDE": "Die Wiederherstellung von Ala'ro",
-      "esES": "El renacer de Ala'ro",
-      "esMX": "La restauración de Ala'ro",
-      "frFR": "La restauration d’Ala’ro",
-      "koKR": "알라로의 회복",
-      "ptBR": "A Restauração de Ala'ro",
-      "ruRU": "Восстановление Ала'ро",
-      "zhCN": "阿拉罗的复苏",
-      "zhTW": "阿萊洛的恢復"
-     },
-     "portrait": 138023
-    },
-    {
-     "creatures": [
-      250074
-     ],
-     "encounter": 3343,
-     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3343-icon.jpg",
-     "kind": "boss",
-     "loot": [
-      [
-       278224,
-       0
-      ],
-      [
-       278389,
-       0
-      ],
-      [
-       278390,
-       0
-      ],
-      [
-       278393,
-       0
-      ],
-      [
-       278410,
-       0
-      ],
-      [
-       278411,
-       0
-      ],
-      [
-       278412,
-       0
-      ],
-      [
-       278451,
-       0
-      ],
-      [
-       278502,
-       0
-      ],
-      [
-       279040,
-       0
-      ],
-      [
-       279041,
-       0
-      ],
-      [
-       279042,
-       0
-      ],
-      [
-       16665,
-       0
-      ]
-     ],
-     "name": "Tracker Stillwind",
-     "names": {
-      "deDE": "Fährtenleser Stillwind",
-      "esES": "Rastreador Ventoleve",
-      "esMX": "Rastreador Ventoleve",
-      "frFR": "Pisteur Mortebrise",
-      "koKR": "추적자 스틸윈드",
-      "ptBR": "Rastreador Brisacalma",
-      "ruRU": "Следопыт Штиль",
-      "zhCN": "追踪者静风",
-      "zhTW": "追蹤者靜風"
-     },
-     "portrait": 136167
     },
     {
      "creatures": [
@@ -58481,6 +57913,102 @@
       "zhTW": "腐朽古樹"
      },
      "portrait": 137771,
+     "seen": 3
+    },
+    {
+     "creatures": [
+      250070
+     ],
+     "encounter": 3338,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3338-icon.jpg",
+     "kind": "boss",
+     "loot": [
+      [
+       278416,
+       66.7
+      ],
+      [
+       278420,
+       66.7
+      ],
+      [
+       278422,
+       33.3
+      ],
+      [
+       278508,
+       33.3
+      ],
+      [
+       278226,
+       0
+      ],
+      [
+       278227,
+       0
+      ],
+      [
+       278413,
+       0
+      ],
+      [
+       278414,
+       0
+      ],
+      [
+       278417,
+       0
+      ],
+      [
+       278418,
+       0
+      ],
+      [
+       278419,
+       0
+      ],
+      [
+       278421,
+       0
+      ],
+      [
+       278424,
+       0
+      ],
+      [
+       278425,
+       0
+      ],
+      [
+       278426,
+       0
+      ],
+      [
+       278503,
+       0
+      ],
+      [
+       278510,
+       0
+      ],
+      [
+       278514,
+       0
+      ]
+     ],
+     "name": "Old Gloomlurker",
+     "names": {
+      "deDE": "Alter Finsterlauerer",
+      "esES": "Viejo Acechapenumbras",
+      "esMX": "Antiguo acechador penumbroso",
+      "frFR": "Vieux Sombrerôdeur",
+      "koKR": "늙은 암울잠복자",
+      "ptBR": "Velho Espreitreva",
+      "ruRU": "Старый мглистый скрытень",
+      "zhCN": "老暮暗潜伏者",
+      "zhTW": "老幽潛者"
+     },
+     "portrait": 140148,
      "seen": 3
     },
     {
@@ -58650,6 +58178,494 @@
      },
      "portrait": 136184,
      "seen": 1
+    },
+    {
+     "creatures": [
+      250080,
+      250081,
+      263564
+     ],
+     "encounter": 3339,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3339-icon.jpg",
+     "kind": "boss",
+     "loot": [
+      [
+       278255,
+       66.7
+      ],
+      [
+       278268,
+       66.7
+      ],
+      [
+       278256,
+       33.3
+      ],
+      [
+       278263,
+       33.3
+      ],
+      [
+       278218,
+       0
+      ],
+      [
+       278254,
+       0
+      ],
+      [
+       278257,
+       0
+      ],
+      [
+       278258,
+       0
+      ],
+      [
+       278259,
+       0
+      ],
+      [
+       278260,
+       0
+      ],
+      [
+       278264,
+       0
+      ],
+      [
+       278266,
+       0
+      ],
+      [
+       278267,
+       0
+      ],
+      [
+       278269,
+       0
+      ],
+      [
+       278498,
+       0
+      ],
+      [
+       278520,
+       0
+      ],
+      [
+       278526,
+       0
+      ],
+      [
+       278539,
+       0
+      ],
+      [
+       279489,
+       0
+      ]
+     ],
+     "name": "Time-Lost Battalion",
+     "names": {
+      "deDE": "Zeitverlorenes Bataillon",
+      "esES": "Batallón Tiempo Perdido",
+      "esMX": "Batallón Perdido en el Tiempo",
+      "frFR": "Bataillon perdu dans le temps",
+      "koKR": "잃어버린 시간의 대대",
+      "ptBR": "Batalhão Perdido no Tempo",
+      "ruRU": "Затерянный во времени батальон",
+      "zhCN": "迷时军团",
+      "zhTW": "時光流逝軍團"
+     },
+     "portrait": 136166,
+     "seen": 3
+    },
+    {
+     "creatures": [
+      257638
+     ],
+     "encounter": 3340,
+     "game_name": "Sylvestris and Stormwraith",
+     "game_names": {
+      "ruRU": "Сильвестра и Гиблошторм"
+     },
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3340-icon.jpg",
+     "kind": "boss",
+     "loot": [
+      [
+       278272,
+       100.0
+      ],
+      [
+       278537,
+       100.0
+      ],
+      [
+       18203,
+       0
+      ],
+      [
+       278219,
+       0
+      ],
+      [
+       278220,
+       0
+      ],
+      [
+       278273,
+       0
+      ],
+      [
+       278274,
+       0
+      ],
+      [
+       278275,
+       0
+      ],
+      [
+       278277,
+       0
+      ],
+      [
+       278278,
+       0
+      ],
+      [
+       278280,
+       0
+      ],
+      [
+       278294,
+       0
+      ],
+      [
+       278295,
+       0
+      ],
+      [
+       278296,
+       0
+      ],
+      [
+       278297,
+       0
+      ],
+      [
+       278298,
+       0
+      ],
+      [
+       278499,
+       0
+      ],
+      [
+       278546,
+       0
+      ],
+      [
+       278547,
+       0
+      ]
+     ],
+     "name": "Sylvestris Dusksong",
+     "names": {
+      "deDE": "Sylvestris und Sturmgeist",
+      "esES": "Sylvestris y Tormentánima",
+      "esMX": "Sylvestris y Tempestánima",
+      "frFR": "Sylvestris et Voltombre",
+      "koKR": "실베스트리스와 폭풍망령",
+      "ptBR": "Sylvestris e Aparição da Tempestade",
+      "ruRU": "Сильвестра Сумрачная Песня",
+      "zhCN": "希尔维斯翠丝与风暴怨灵",
+      "zhTW": "席兒維絲翠與暴風怨靈"
+     },
+     "portrait": 140306,
+     "seen": 1
+    },
+    {
+     "creatures": [
+      249787
+     ],
+     "encounter": 3341,
+     "game_name": "Priestess of the Eclipse",
+     "game_names": {
+      "ruRU": "Жрица Затмения"
+     },
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3341-icon.jpg",
+     "kind": "boss",
+     "loot": [
+      [
+       278304,
+       100.0
+      ],
+      [
+       278311,
+       100.0
+      ],
+      [
+       278221,
+       0
+      ],
+      [
+       278299,
+       0
+      ],
+      [
+       278300,
+       0
+      ],
+      [
+       278301,
+       0
+      ],
+      [
+       278302,
+       0
+      ],
+      [
+       278303,
+       0
+      ],
+      [
+       278305,
+       0
+      ],
+      [
+       278306,
+       0
+      ],
+      [
+       278307,
+       0
+      ],
+      [
+       278308,
+       0
+      ],
+      [
+       278309,
+       0
+      ],
+      [
+       278310,
+       0
+      ],
+      [
+       278500,
+       0
+      ],
+      [
+       278524,
+       0
+      ],
+      [
+       278538,
+       0
+      ],
+      [
+       278540,
+       0
+      ],
+      [
+       279487,
+       0
+      ]
+     ],
+     "name": "Anara Chillwind",
+     "names": {
+      "deDE": "Priesterin der Finsternis",
+      "esES": "Sacerdotisa del Eclipse",
+      "esMX": "Sacerdotisa del Eclipse",
+      "frFR": "Prêtresse de l’éclipse",
+      "koKR": "월식의 여사제",
+      "ptBR": "Sacerdotisa do Eclipse",
+      "ruRU": "Анара Холодный Ветер",
+      "zhCN": "月蚀女祭司",
+      "zhTW": "月蝕女祭司"
+     },
+     "portrait": 136065,
+     "seen": 1
+    },
+    {
+     "creatures": [
+      253861
+     ],
+     "encounter": 3342,
+     "game_name": "The Restoration of Ala'ro",
+     "game_names": {
+      "ruRU": "Восстановление Ала'ро"
+     },
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3342-icon.jpg",
+     "kind": "boss",
+     "loot": [
+      [
+       278222,
+       0
+      ],
+      [
+       278223,
+       0
+      ],
+      [
+       278312,
+       0
+      ],
+      [
+       278313,
+       0
+      ],
+      [
+       278314,
+       0
+      ],
+      [
+       278315,
+       0
+      ],
+      [
+       278316,
+       0
+      ],
+      [
+       278317,
+       0
+      ],
+      [
+       278318,
+       0
+      ],
+      [
+       278319,
+       0
+      ],
+      [
+       278320,
+       0
+      ],
+      [
+       278321,
+       0
+      ],
+      [
+       278322,
+       0
+      ],
+      [
+       278323,
+       0
+      ],
+      [
+       278480,
+       0
+      ],
+      [
+       278501,
+       0
+      ],
+      [
+       278541,
+       0
+      ],
+      [
+       278542,
+       0
+      ],
+      [
+       278544,
+       0
+      ]
+     ],
+     "name": "Elder Minderel",
+     "names": {
+      "deDE": "Die Wiederherstellung von Ala'ro",
+      "esES": "El renacer de Ala'ro",
+      "esMX": "La restauración de Ala'ro",
+      "frFR": "La restauration d’Ala’ro",
+      "koKR": "알라로의 회복",
+      "ptBR": "A Restauração de Ala'ro",
+      "ruRU": "Старейшина Миндерел",
+      "zhCN": "阿拉罗的复苏",
+      "zhTW": "阿萊洛的恢復"
+     },
+     "portrait": 138023
+    },
+    {
+     "creatures": [
+      250074
+     ],
+     "encounter": 3343,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3343-icon.jpg",
+     "kind": "boss",
+     "loot": [
+      [
+       278224,
+       0
+      ],
+      [
+       278389,
+       0
+      ],
+      [
+       278390,
+       0
+      ],
+      [
+       278393,
+       0
+      ],
+      [
+       278410,
+       0
+      ],
+      [
+       278411,
+       0
+      ],
+      [
+       278412,
+       0
+      ],
+      [
+       278451,
+       0
+      ],
+      [
+       278502,
+       0
+      ],
+      [
+       279040,
+       0
+      ],
+      [
+       279041,
+       0
+      ],
+      [
+       279042,
+       0
+      ],
+      [
+       16665,
+       0
+      ]
+     ],
+     "name": "Tracker Stillwind",
+     "names": {
+      "deDE": "Fährtenleser Stillwind",
+      "esES": "Rastreador Ventoleve",
+      "esMX": "Rastreador Ventoleve",
+      "frFR": "Pisteur Mortebrise",
+      "koKR": "추적자 스틸윈드",
+      "ptBR": "Rastreador Brisacalma",
+      "ruRU": "Следопыт Штиль",
+      "zhCN": "追踪者静风",
+      "zhTW": "追蹤者靜風"
+     },
+     "portrait": 136167
     },
     {
      "creatures": [
@@ -59235,70 +59251,70 @@
     },
     {
      "creatures": [
-      259866
+      259904
      ],
-     "encounter": 3483,
-     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3483-icon.jpg",
+     "encounter": 3486,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3486-icon.jpg",
      "kind": "boss",
      "loot": [
       [
-       278930,
-       66.7
+       278668,
+       100.0
       ],
       [
-       278661,
-       33.3
-      ],
-      [
-       278667,
+       278669,
        0
       ],
       [
-       278927,
+       278947,
        0
       ],
       [
-       278928,
+       278958,
        0
       ],
       [
-       278929,
+       278959,
        0
       ],
       [
-       278931,
+       278960,
        0
       ],
       [
-       278932,
+       278961,
        0
       ],
       [
-       278933,
+       278962,
        0
       ],
       [
-       279495,
+       278963,
        0
       ],
       [
-       277178,
+       279497,
+       0
+      ],
+      [
+       277175,
        100.0
       ]
      ],
-     "name": "Well of Sorrow",
+     "name": "Elder Tangleclaw",
      "names": {
-      "deDE": "Brunnen des Kummers",
-      "esES": "Pozo de lamentos",
-      "esMX": "Pozo de lamento",
-      "frFR": "Puits du chagrin",
-      "koKR": "슬픔의 샘",
-      "ptBR": "Poço dos Lamentos",
-      "ruRU": "Купель скорби",
-      "zhCN": "悲伤之井",
-      "zhTW": "悲傷之井"
+      "deDE": "Ältester Tangleclaw",
+      "esES": "Anciano Garranudo",
+      "esMX": "Anciano Zarpanudo",
+      "frFR": "Ancien Griffe-nouée",
+      "koKR": "장로 얽힌발톱",
+      "ptBR": "Ancião Garrosca",
+      "ruRU": "Старейшина Чащекоготь",
+      "zhCN": "长者纠爪",
+      "zhTW": "纏爪長者"
      },
-     "portrait": 144287,
+     "portrait": 145087,
      "seen": 3
     },
     {
@@ -59435,71 +59451,112 @@
     },
     {
      "creatures": [
-      259904
+      259866
      ],
-     "encounter": 3486,
-     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3486-icon.jpg",
+     "encounter": 3483,
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3483-icon.jpg",
      "kind": "boss",
      "loot": [
       [
-       278668,
-       100.0
+       278930,
+       66.7
       ],
       [
-       278669,
+       278661,
+       33.3
+      ],
+      [
+       278667,
        0
       ],
       [
-       278947,
+       278927,
        0
       ],
       [
-       278958,
+       278928,
        0
       ],
       [
-       278959,
+       278929,
        0
       ],
       [
-       278960,
+       278931,
        0
       ],
       [
-       278961,
+       278932,
        0
       ],
       [
-       278962,
+       278933,
        0
       ],
       [
-       278963,
+       279495,
        0
       ],
       [
-       279497,
-       0
-      ],
-      [
-       277175,
+       277178,
        100.0
       ]
      ],
-     "name": "Elder Tangleclaw",
+     "name": "Well of Sorrow",
      "names": {
-      "deDE": "Ältester Tangleclaw",
-      "esES": "Anciano Garranudo",
-      "esMX": "Anciano Zarpanudo",
-      "frFR": "Ancien Griffe-nouée",
-      "koKR": "장로 얽힌발톱",
-      "ptBR": "Ancião Garrosca",
-      "ruRU": "Старейшина Чащекоготь",
-      "zhCN": "长者纠爪",
-      "zhTW": "纏爪長者"
+      "deDE": "Brunnen des Kummers",
+      "esES": "Pozo de lamentos",
+      "esMX": "Pozo de lamento",
+      "frFR": "Puits du chagrin",
+      "koKR": "슬픔의 샘",
+      "ptBR": "Poço dos Lamentos",
+      "ruRU": "Купель скорби",
+      "zhCN": "悲伤之井",
+      "zhTW": "悲傷之井"
      },
-     "portrait": 145087,
+     "portrait": 144287,
      "seen": 3
+    },
+    {
+     "creatures": [
+      259911
+     ],
+     "encounter": 3487,
+     "game_names": {
+      "ruRU": "Дел'линар Лесная Песнь"
+     },
+     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3487-icon.jpg",
+     "kind": "boss",
+     "loot": [
+      [
+       278937,
+       0
+      ],
+      [
+       278940,
+       0
+      ],
+      [
+       278941,
+       0
+      ],
+      [
+       278975,
+       0
+      ]
+     ],
+     "name": "Del'lynar Songwood",
+     "names": {
+      "deDE": "Del'lynar Sangholz",
+      "esES": "Del'lynar Melomadera",
+      "esMX": "Del'lynar Xilocanto",
+      "frFR": "Del’lynar Chantebois",
+      "koKR": "델리나르 송우드",
+      "ptBR": "Del'lynar Cantadeira",
+      "ruRU": "Дел'линар Поющее Древо",
+      "zhCN": "德利纳尔·歌木",
+      "zhTW": "德萊納‧歌木"
+     }
     },
     {
      "creatures": [
@@ -59507,6 +59564,10 @@
       259906
      ],
      "encounter": 3485,
+     "game_name": "Torment of the Sayaad",
+     "game_names": {
+      "ruRU": "Мучения сайаадов"
+     },
      "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3485-icon.jpg",
      "kind": "boss",
      "loot": [
@@ -59563,7 +59624,7 @@
        0
       ]
      ],
-     "name": "Torment of the Sayaad",
+     "name": "Ravus and Darlissa",
      "names": {
       "deDE": "Qual der Sayaad",
       "esES": "Tormento de los sayaad",
@@ -59571,49 +59632,11 @@
       "frFR": "Tourment des Sayaads",
       "koKR": "세이야드의 고통",
       "ptBR": "Tormento dos Sayaad",
-      "ruRU": "Мучения сайаадов",
+      "ruRU": "Равий и Дарлисса",
       "zhCN": "萨亚德的折磨",
       "zhTW": "薩亞德的苦痛"
      },
      "portrait": 2834
-    },
-    {
-     "creatures": [
-      259911
-     ],
-     "encounter": 3487,
-     "icon": "https://assets.rpglogs.com/img/warcraft/bosses/3487-icon.jpg",
-     "kind": "boss",
-     "loot": [
-      [
-       278937,
-       0
-      ],
-      [
-       278940,
-       0
-      ],
-      [
-       278941,
-       0
-      ],
-      [
-       278975,
-       0
-      ]
-     ],
-     "name": "Del'lynar Songwood",
-     "names": {
-      "deDE": "Del'lynar Sangholz",
-      "esES": "Del'lynar Melomadera",
-      "esMX": "Del'lynar Xilocanto",
-      "frFR": "Del’lynar Chantebois",
-      "koKR": "델리나르 송우드",
-      "ptBR": "Del'lynar Cantadeira",
-      "ruRU": "Дел'линар Лесная Песнь",
-      "zhCN": "德利纳尔·歌木",
-      "zhTW": "德萊納‧歌木"
-     }
     },
     {
      "creatures": [
