@@ -28,11 +28,11 @@
   },
   "quests": {
     "library": "LibForeverQuests",
-    "version": "2026.12.24.3",
-    "tag": "v2026.12.24.3",
+    "version": "2026.12.25",
+    "tag": "v2026.12.25",
     "build": "1.60.1.71619",
-    "sha256": "d2713362f1aac7612a51b7c2bb29d17f2e4d499a7a7421e47249a41cacc353ba",
-    "bytes": 2393330,
-    "source": "https://github.com/Danpiel/LibForeverQuests/blob/v2026.12.24.3/dataset/forever-quests.json"
+    "sha256": "c9e53464769dc36978fa9f06136c00f2c0d1bd5261bd97116e9ab3e6ad48aeb9",
+    "bytes": 2393343,
+    "source": "https://github.com/Danpiel/LibForeverQuests/blob/v2026.12.25/dataset/forever-quests.json"
   }
 }
