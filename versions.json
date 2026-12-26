@@ -1,12 +1,12 @@
 {
   "loot": {
     "library": "LibForeverLoot",
-    "version": "2026.12.25.2",
-    "tag": "v2026.12.25.2",
+    "version": "2026.12.26",
+    "tag": "v2026.12.26",
     "build": "1.60.1.71619",
-    "sha256": "a922f66d323d611d81096e0b323c59680fe071a80073a2d9938cca61f687dd08",
+    "sha256": "35ab4e07a8fd0b619c4be695dcb36a01a1d5b80d99c789f2e6895922e845d450",
     "bytes": 1189651,
-    "source": "https://github.com/Danpiel/LibForeverLoot/blob/v2026.12.25.2/dataset/forever-loot.json"
+    "source": "https://github.com/Danpiel/LibForeverLoot/blob/v2026.12.26/dataset/forever-loot.json"
   },
   "factions": {
     "library": "LibForeverFactions",
@@ -28,11 +28,11 @@
   },
   "quests": {
     "library": "LibForeverQuests",
-    "version": "2026.12.25.2",
-    "tag": "v2026.12.25.2",
+    "version": "2026.12.26",
+    "tag": "v2026.12.26",
     "build": "1.60.1.71619",
-    "sha256": "39e2e3384b4c86837a21956611d49ae2c602603620f1793225b84438fded8b75",
-    "bytes": 2394457,
-    "source": "https://github.com/Danpiel/LibForeverQuests/blob/v2026.12.25.2/dataset/forever-quests.json"
+    "sha256": "3b7a82199e19c80c0de632b84142dab11a6199836ceaf195dac20bec92bcba93",
+    "bytes": 2395543,
+    "source": "https://github.com/Danpiel/LibForeverQuests/blob/v2026.12.26/dataset/forever-quests.json"
   }
 }
