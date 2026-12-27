@@ -1,12 +1,12 @@
 {
   "loot": {
     "library": "LibForeverLoot",
-    "version": "2026.12.26.3",
-    "tag": "v2026.12.26.3",
+    "version": "2026.12.27",
+    "tag": "v2026.12.27",
     "build": "1.60.1.71619",
-    "sha256": "aa71e17b04b713138dcec560c8dbb6f0e9950ebf2853d15f41ff05a9bcf75fa5",
+    "sha256": "122592ec262265b0ec2a67368c463e5b90d0466dadb8b42b95feeb272587004d",
     "bytes": 1191540,
-    "source": "https://github.com/Danpiel/LibForeverLoot/blob/v2026.12.26.3/dataset/forever-loot.json"
+    "source": "https://github.com/Danpiel/LibForeverLoot/blob/v2026.12.27/dataset/forever-loot.json"
   },
   "factions": {
     "library": "LibForeverFactions",
