@@ -1,38 +1,38 @@
 {
   "loot": {
     "library": "LibForeverLoot",
-    "version": "2026.12.28.2",
-    "tag": "v2026.12.28.2",
+    "version": "2026.12.29",
+    "tag": "v2026.12.29",
     "build": "1.60.1.71619",
-    "sha256": "47d96208381380b06378e4921560954e8de7c91ec0ea08927e98d750894fe638",
-    "bytes": 1197517,
-    "source": "https://github.com/Danpiel/LibForeverLoot/blob/v2026.12.28.2/dataset/forever-loot.json"
+    "sha256": "f152d87c706a7c7a01e92455a206d3b9f8ec1b6c329bdccf790f2bb140468d66",
+    "bytes": 1198125,
+    "source": "https://github.com/Danpiel/LibForeverLoot/blob/v2026.12.29/dataset/forever-loot.json"
   },
   "factions": {
     "library": "LibForeverFactions",
-    "version": "2026.12.28",
-    "tag": "v2026.12.28",
+    "version": "2026.12.29",
+    "tag": "v2026.12.29",
     "build": "1.60.1.71619",
-    "sha256": "da3f09099ba967e10d1c228e0d4055f80459d682475fcf6ee146c8fdf29da57b",
+    "sha256": "cc63f0ae3bbd235be3911bc8123efe83c3c1bbd02109d8926b0eae9ff5121617",
     "bytes": 869749,
-    "source": "https://github.com/Danpiel/LibForeverFactions/blob/v2026.12.28/dataset/forever-factions.json"
+    "source": "https://github.com/Danpiel/LibForeverFactions/blob/v2026.12.29/dataset/forever-factions.json"
   },
   "professions": {
     "library": "LibForeverProfessions",
-    "version": "2026.12.28.2",
-    "tag": "v2026.12.28.2",
+    "version": "2026.12.29",
+    "tag": "v2026.12.29",
     "build": "1.60.1.71619",
-    "sha256": "517b748983d93061da2b2a3286ac42d1d5ec08f351a4745baa54e4bcf2ce3a62",
-    "bytes": 2280653,
-    "source": "https://github.com/Danpiel/LibForeverProfessions/blob/v2026.12.28.2/dataset/forever-professions.json"
+    "sha256": "3e7c78903cdc50d99a1f368355e491be5245045ff515567e57fdfd6bd721cc5e",
+    "bytes": 2280793,
+    "source": "https://github.com/Danpiel/LibForeverProfessions/blob/v2026.12.29/dataset/forever-professions.json"
   },
   "quests": {
     "library": "LibForeverQuests",
-    "version": "2026.12.28.2",
-    "tag": "v2026.12.28.2",
+    "version": "2026.12.29",
+    "tag": "v2026.12.29",
     "build": "1.60.1.71619",
-    "sha256": "3b341e5541aa36f2a0e99305a267f69bff2ba45aed06a1355260c7e7e9275d61",
-    "bytes": 2397719,
-    "source": "https://github.com/Danpiel/LibForeverQuests/blob/v2026.12.28.2/dataset/forever-quests.json"
+    "sha256": "31a5d748d5b3a98447ac21ca12e70a6509c2beb625720ac3f36e5637be055282",
+    "bytes": 2397904,
+    "source": "https://github.com/Danpiel/LibForeverQuests/blob/v2026.12.29/dataset/forever-quests.json"
   }
 }
